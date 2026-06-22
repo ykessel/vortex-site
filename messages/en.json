@@ -1,0 +1,257 @@
+{
+  "nav": {
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "about": "About",
+    "process": "Process",
+    "contact": "Contact",
+    "cta": "Start a project →"
+  },
+  "hero": {
+    "badge": "Available for new projects",
+    "headline1": "We build",
+    "headline2": "what's next",
+    "headline3": "for your business.",
+    "sub": "Web & mobile products for startups, e-commerce and enterprise — crafted in Brazil, shipped worldwide.",
+    "ctaPrimary": "Start a project ↗",
+    "ctaSecondary": "See our work",
+    "scrollLabel": "SCROLL TO EXPLORE",
+    "stats": {
+      "projects": "+50",
+      "projectsLabel": "Projects delivered",
+      "clients": "+30",
+      "clientsLabel": "Clients in 8 countries",
+      "onTime": "100%",
+      "onTimeLabel": "Projects on time",
+      "years": "5+",
+      "yearsLabel": "Years of experience"
+    }
+  },
+  "clients": {
+    "label": "Companies that trust Vortex",
+    "list": ["Alpha Corp", "StartupBR", "TechCorp", "E-Market", "Inova Labs", "Scala Inc", "NovaBrand", "DataFlow"]
+  },
+  "services": {
+    "label": "What we do",
+    "headline1": "From MVP to enterprise.",
+    "headline2": "We make it happen.",
+    "sub": "Every project is unique. Our approach is too.",
+    "cta": "Talk about my project",
+    "items": [
+      {
+        "icon": "🌐",
+        "title": "Web Development",
+        "desc": "High-performance websites, platforms and web systems. Experiences that convert and scale.",
+        "tags": ["Next.js", "React", "Node.js", "TypeScript"]
+      },
+      {
+        "icon": "📱",
+        "title": "Mobile Apps",
+        "desc": "Native or cross-platform iOS and Android apps. From idea to App Store and Google Play.",
+        "tags": ["React Native", "Flutter", "Swift", "Kotlin"]
+      },
+      {
+        "icon": "🎨",
+        "title": "UI/UX Design",
+        "desc": "Interfaces that delight and convert. User research, prototyping and full design systems.",
+        "tags": ["Figma", "Design System", "Prototyping"]
+      },
+      {
+        "icon": "🚀",
+        "title": "MVP for Startups",
+        "desc": "Your idea as a product in weeks, not months. We prioritise the essential and launch fast.",
+        "tags": ["Lean", "Agile", "Launch-ready"]
+      },
+      {
+        "icon": "🛒",
+        "title": "E-commerce",
+        "desc": "Stores and selling platforms that generate revenue. From storefront to complex integrations.",
+        "tags": ["Shopify", "WooCommerce", "Custom"]
+      },
+      {
+        "icon": "🔧",
+        "title": "Tech Consulting",
+        "desc": "Architecture, code reviews, stack decisions and technical mentorship for better decisions.",
+        "tags": ["Architecture", "Code Review", "Stack"]
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "Our portfolio",
+    "headline1": "Projects that",
+    "headline2": "deliver results.",
+    "sub": "We don't just make beautiful sites. We build products that grow with the client's business.",
+    "filters": ["All", "Web", "Mobile", "E-commerce", "Startups"],
+    "ctaFinal": "View all projects",
+    "viewCase": "Read full case study",
+    "items": [
+      {
+        "cat": "Web App · SaaS",
+        "title": "Management Platform",
+        "desc": "A solution that reduced operational time by 60% and scales to over 10,000 users.",
+        "kpis": ["+60% efficiency", "10k+ users", "4 months"],
+        "tag": "Web",
+        "size": "large"
+      },
+      {
+        "cat": "Mobile · iOS & Android",
+        "title": "Mobility App",
+        "desc": "50k downloads in the first quarter. UX rated 4.8 stars across stores.",
+        "kpis": ["50k+ downloads", "4.8 ⭐"],
+        "tag": "Mobile",
+        "size": "normal"
+      },
+      {
+        "cat": "E-commerce · Custom",
+        "title": "Premium Store",
+        "desc": "+120% conversion rate increase. $400k+ in sales in the first year.",
+        "kpis": ["+120% conversion", "$400k+ sales"],
+        "tag": "E-commerce",
+        "size": "normal"
+      }
+    ]
+  },
+  "about": {
+    "label": "About us",
+    "headline1": "Built in Brazil.",
+    "headline2": "Thinking global.",
+    "p1": "Vortex was born from frustration with agencies that deliver code but don't understand business. That make beautiful but slow sites. That disappear after launch.",
+    "p2": "We are a team of designers and engineers obsessed with product — who believe technology only has value when it solves a real problem.",
+    "p3": "Based in Brazil, with experience in projects for clients in the US, Europe and Latin America.",
+    "cta": "Meet the team",
+    "stats": [
+      { "num": "+50", "label": "Projects delivered" },
+      { "num": "+30", "label": "Happy clients" },
+      { "num": "100%", "label": "Projects on time" },
+      { "num": "5+", "label": "Years of experience" }
+    ],
+    "team": [
+      { "name": "[Your name]", "role": "Founder & Lead Dev" },
+      { "name": "[Name]", "role": "Lead Designer" },
+      { "name": "[Name]", "role": "Backend Engineer" },
+      { "name": "[Name]", "role": "Mobile Dev" }
+    ]
+  },
+  "process": {
+    "label": "How we work",
+    "headline1": "No surprises.",
+    "headline2": "Just delivery.",
+    "sub": "A clear process from the first call to launch — and beyond.",
+    "cta": "Start my project",
+    "steps": [
+      {
+        "num": "01",
+        "name": "Discovery",
+        "time": "1–2 weeks",
+        "desc": "We understand your business, users and goals before writing a single line of code. One week of immersion that saves months of rework."
+      },
+      {
+        "num": "02",
+        "name": "Design & Prototype",
+        "time": "2–3 weeks",
+        "desc": "Wireframes, hi-fi design and interactive prototype. You approve every screen before we code. Zero surprises on delivery."
+      },
+      {
+        "num": "03",
+        "name": "Development",
+        "time": "4–8 weeks",
+        "desc": "Clean, tested, documented code. Continuous deployment with weekly updates so you can track progress in real time."
+      },
+      {
+        "num": "04",
+        "name": "QA & Testing",
+        "time": "1–2 weeks",
+        "desc": "Usability, performance, security and compatibility testing. We only launch when we are confident it is perfect."
+      },
+      {
+        "num": "05",
+        "name": "Launch & Support",
+        "time": "Ongoing",
+        "desc": "Monitored deploy, team training and 30 days of post-launch support included. Because launch is the beginning, not the end."
+      }
+    ]
+  },
+  "testimonials": {
+    "label": "What they say about us",
+    "headline1": "Clients who",
+    "headline2": "trust Vortex.",
+    "items": [
+      {
+        "quote": "Vortex delivered our app in 3 months — on time, on budget and with a quality that surprised us. We have already recommended them to three partners.",
+        "highlight": "surprised us",
+        "name": "[Client Name]",
+        "role": "CEO · [Company]",
+        "country": "Brazil",
+        "initial": "A"
+      },
+      {
+        "quote": "Working with Vortex was unlike anything I had experienced with other agencies. They truly understand product, not just code.",
+        "highlight": "understand product",
+        "name": "[Client Name]",
+        "role": "Co-founder & CTO · [Company]",
+        "country": "United States",
+        "initial": "B"
+      },
+      {
+        "quote": "In 6 weeks we had a working MVP with real users testing it. The speed without sacrificing quality is what sets Vortex apart.",
+        "highlight": "speed without sacrificing quality",
+        "name": "[Client Name]",
+        "role": "Founder · [Startup]",
+        "country": "Brazil",
+        "initial": "C"
+      }
+    ]
+  },
+  "contact": {
+    "label": "Get in touch",
+    "headline1": "Next project?",
+    "headline2": "Let's talk.",
+    "sub": "Tell us a bit about what you need. We respond within 24 hours.",
+    "badge": "We respond within 24 business hours",
+    "channels": {
+      "whatsapp": { "label": "WhatsApp", "value": "Message on WhatsApp" },
+      "calendly": { "label": "Book a call", "value": "Schedule 30 minutes" },
+      "email": { "label": "Direct email", "value": "hello@vortex.dev" }
+    },
+    "form": {
+      "name": "Your name",
+      "namePlaceholder": "John Smith",
+      "email": "Your email",
+      "emailPlaceholder": "john@company.com",
+      "company": "Your company (optional)",
+      "companyPlaceholder": "Company name",
+      "projectType": "Project type",
+      "projectTypes": ["Website / Landing Page", "Web App / Platform", "Mobile App", "E-commerce", "MVP / Startup", "Consulting", "Other"],
+      "budget": "Estimated budget",
+      "budgets": ["Under $5k", "$5k – $15k", "$15k – $30k", "Over $30k", "Not sure yet"],
+      "message": "Tell us more about the project",
+      "messagePlaceholder": "Describe what you need...",
+      "submit": "Send message ↗",
+      "submitDone": "Message sent ✓",
+      "privacy": "By submitting, you agree to our Privacy Policy. Your data is only used to respond to your message.",
+      "select": "Select..."
+    }
+  },
+  "footer": {
+    "tagline": "We build digital that moves business. Brazil · Remote Global.",
+    "location": "Brazil · Remote Global",
+    "copyright": "© 2025 Vortex Digital. All rights reserved.",
+    "cols": {
+      "services": {
+        "title": "Services",
+        "links": ["Web Development", "Mobile Apps", "UI/UX Design", "MVP for Startups", "E-commerce", "Consulting"]
+      },
+      "company": {
+        "title": "Company",
+        "links": ["About us", "Portfolio", "Blog", "Process", "Contact"]
+      },
+      "legal": {
+        "title": "Legal",
+        "links": ["Privacy policy", "Terms of use", "Cookie policy (GDPR)"]
+      }
+    }
+  },
+  "preloader": {
+    "letters": ["V", "o", "r", "t", "e", "x", "."]
+  }
+}

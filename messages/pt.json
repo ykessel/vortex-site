@@ -1,0 +1,257 @@
+{
+  "nav": {
+    "services": "Serviços",
+    "portfolio": "Portfólio",
+    "about": "Sobre",
+    "process": "Processo",
+    "contact": "Contato",
+    "cta": "Iniciar projeto →"
+  },
+  "hero": {
+    "badge": "Disponível para novos projetos",
+    "headline1": "Construímos o",
+    "headline2": "digital",
+    "headline3": "que move negócios.",
+    "sub": "Aplicativos web e mobile para startups, e-commerces e empresas que querem crescer de verdade. Feito no Brasil, entregue para o mundo.",
+    "ctaPrimary": "Iniciar um projeto ↗",
+    "ctaSecondary": "Ver nossos trabalhos",
+    "scrollLabel": "ROLE PARA EXPLORAR",
+    "stats": {
+      "projects": "+50",
+      "projectsLabel": "Projetos entregues",
+      "clients": "+30",
+      "clientsLabel": "Clientes em 8 países",
+      "onTime": "100%",
+      "onTimeLabel": "Projetos no prazo",
+      "years": "5+",
+      "yearsLabel": "Anos de experiência"
+    }
+  },
+  "clients": {
+    "label": "Empresas que confiam na Vortex",
+    "list": ["Empresa Alpha", "StartupBR", "TechCorp", "E-Market", "Inova Labs", "Scala Inc", "NovaMarca", "DataFlow"]
+  },
+  "services": {
+    "label": "O que fazemos",
+    "headline1": "Do MVP ao enterprise.",
+    "headline2": "Fazemos tudo acontecer.",
+    "sub": "Cada projeto é único. Nossa abordagem também.",
+    "cta": "Falar sobre meu projeto",
+    "items": [
+      {
+        "icon": "🌐",
+        "title": "Desenvolvimento Web",
+        "desc": "Sites, plataformas e sistemas web de alta performance. Experiências que convertem e escalam.",
+        "tags": ["Next.js", "React", "Node.js", "TypeScript"]
+      },
+      {
+        "icon": "📱",
+        "title": "Apps Mobile",
+        "desc": "Aplicativos iOS e Android nativos ou cross-platform. Da ideia ao deploy nas lojas.",
+        "tags": ["React Native", "Flutter", "Swift", "Kotlin"]
+      },
+      {
+        "icon": "🎨",
+        "title": "Design UI/UX",
+        "desc": "Interfaces que encantam e convertem. Pesquisa, prototipação e design system completo.",
+        "tags": ["Figma", "Design System", "Prototipação"]
+      },
+      {
+        "icon": "🚀",
+        "title": "MVP para Startups",
+        "desc": "Sua ideia em produto em semanas, não meses. Priorizamos o essencial e lançamos rápido.",
+        "tags": ["Lean", "Agile", "Launch-ready"]
+      },
+      {
+        "icon": "🛒",
+        "title": "E-commerce",
+        "desc": "Lojas e plataformas de venda que geram receita. Do storefront às integrações complexas.",
+        "tags": ["Shopify", "WooCommerce", "Custom"]
+      },
+      {
+        "icon": "🔧",
+        "title": "Consultoria Tech",
+        "desc": "Arquitetura, code review, stack e mentoria técnica para times que querem decidir melhor.",
+        "tags": ["Arquitetura", "Code Review", "Stack"]
+      }
+    ]
+  },
+  "portfolio": {
+    "label": "Nosso portfólio",
+    "headline1": "Projetos que",
+    "headline2": "geram resultado.",
+    "sub": "Não fazemos só sites bonitos. Fazemos produtos que crescem com o negócio do cliente.",
+    "filters": ["Todos", "Web", "Mobile", "E-commerce", "Startups"],
+    "ctaFinal": "Ver todos os projetos",
+    "viewCase": "Ver case completo",
+    "items": [
+      {
+        "cat": "Web App · SaaS",
+        "title": "Plataforma de Gestão",
+        "desc": "Solução que reduziu o tempo de operação em 60% e escala para mais de 10 mil usuários.",
+        "kpis": ["+60% eficiência", "10k+ usuários", "4 meses"],
+        "tag": "Web",
+        "size": "large"
+      },
+      {
+        "cat": "Mobile · iOS & Android",
+        "title": "App de Mobilidade",
+        "desc": "50k downloads no primeiro trimestre. UX com 4.8 estrelas nas lojas.",
+        "kpis": ["50k+ downloads", "4.8 ⭐"],
+        "tag": "Mobile",
+        "size": "normal"
+      },
+      {
+        "cat": "E-commerce · Custom",
+        "title": "Loja Premium",
+        "desc": "+120% de conversão. R$2M+ em vendas no primeiro ano.",
+        "kpis": ["+120% conversão", "R$2M+ vendas"],
+        "tag": "E-commerce",
+        "size": "normal"
+      }
+    ]
+  },
+  "about": {
+    "label": "Sobre nós",
+    "headline1": "Feitos no Brasil.",
+    "headline2": "Pensando no mundo.",
+    "p1": "A Vortex nasceu da frustração com agências que entregam código mas não entendem de negócio. Que fazem sites bonitos mas lentos. Que somem depois do launch.",
+    "p2": "Somos uma equipe de designers e engenheiros obcecados com produto — que acreditam que tecnologia só tem valor quando resolve um problema real de verdade.",
+    "p3": "Baseados no Brasil, com experiência em projetos para clientes nos EUA, Europa e América Latina.",
+    "cta": "Conhecer a equipe",
+    "stats": [
+      { "num": "+50", "label": "Projetos entregues" },
+      { "num": "+30", "label": "Clientes satisfeitos" },
+      { "num": "100%", "label": "Projetos no prazo" },
+      { "num": "5+", "label": "Anos de experiência" }
+    ],
+    "team": [
+      { "name": "[Seu nome]", "role": "Founder & Lead Dev" },
+      { "name": "[Nome]", "role": "Lead Designer" },
+      { "name": "[Nome]", "role": "Backend Engineer" },
+      { "name": "[Nome]", "role": "Mobile Dev" }
+    ]
+  },
+  "process": {
+    "label": "Como trabalhamos",
+    "headline1": "Sem surpresas.",
+    "headline2": "Só entregas.",
+    "sub": "Um processo claro do primeiro call até o launch — e depois.",
+    "cta": "Iniciar meu projeto",
+    "steps": [
+      {
+        "num": "01",
+        "name": "Discovery",
+        "time": "1–2 semanas",
+        "desc": "Entendemos seu negócio, seus usuários e seus objetivos antes de escrever uma linha de código. Uma semana de imersão que economiza meses de retrabalho."
+      },
+      {
+        "num": "02",
+        "name": "Design & Protótipo",
+        "time": "2–3 semanas",
+        "desc": "Wireframes, design hi-fi e protótipo interativo. Você aprova cada tela antes de codarmos. Zero surpresas na entrega."
+      },
+      {
+        "num": "03",
+        "name": "Desenvolvimento",
+        "time": "4–8 semanas",
+        "desc": "Código limpo, testado e documentado. Deploy contínuo com atualizações semanais para você acompanhar o progresso em tempo real."
+      },
+      {
+        "num": "04",
+        "name": "QA & Testes",
+        "time": "1–2 semanas",
+        "desc": "Testes de usabilidade, performance, segurança e compatibilidade. Só lançamos quando temos certeza que está perfeito."
+      },
+      {
+        "num": "05",
+        "name": "Launch & Suporte",
+        "time": "Contínuo",
+        "desc": "Deploy monitorado, treinamento da equipe e 30 dias de suporte pós-launch inclusos. Porque lançamento é o início, não o fim."
+      }
+    ]
+  },
+  "testimonials": {
+    "label": "O que dizem sobre nós",
+    "headline1": "Clientes que",
+    "headline2": "confiam na Vortex.",
+    "items": [
+      {
+        "quote": "A Vortex entregou nosso app em 3 meses — no prazo, dentro do orçamento e com uma qualidade que nos surpreendeu. Já indicamos para três parceiros.",
+        "highlight": "surpreendeu",
+        "name": "[Nome do Cliente]",
+        "role": "CEO · [Empresa]",
+        "country": "Brasil",
+        "initial": "A"
+      },
+      {
+        "quote": "Trabalhar com a Vortex foi diferente de tudo que já tive com outras agências. Eles realmente entendem de produto, não só de código.",
+        "highlight": "entendem de produto",
+        "name": "[Nome do Cliente]",
+        "role": "Co-founder & CTO · [Empresa]",
+        "country": "EUA",
+        "initial": "B"
+      },
+      {
+        "quote": "Em 6 semanas tínhamos um MVP funcional com usuários reais testando. A velocidade sem perder qualidade é o que diferencia a Vortex.",
+        "highlight": "velocidade sem perder qualidade",
+        "name": "[Nome do Cliente]",
+        "role": "Founder · [Startup]",
+        "country": "Brasil",
+        "initial": "C"
+      }
+    ]
+  },
+  "contact": {
+    "label": "Fale com a gente",
+    "headline1": "Próximo projeto?",
+    "headline2": "Vamos conversar.",
+    "sub": "Conte um pouco sobre o que você precisa. Respondemos em até 24 horas.",
+    "badge": "Respondemos em até 24h úteis",
+    "channels": {
+      "whatsapp": { "label": "WhatsApp", "value": "Chamar no WhatsApp" },
+      "calendly": { "label": "Agendar call", "value": "Agendar 30 minutos" },
+      "email": { "label": "Email direto", "value": "ola@vortex.dev" }
+    },
+    "form": {
+      "name": "Seu nome",
+      "namePlaceholder": "João Silva",
+      "email": "Seu email",
+      "emailPlaceholder": "joao@empresa.com",
+      "company": "Sua empresa (opcional)",
+      "companyPlaceholder": "Nome da empresa",
+      "projectType": "Tipo de projeto",
+      "projectTypes": ["Site / Landing Page", "Web App / Plataforma", "App Mobile", "E-commerce", "MVP / Startup", "Consultoria", "Outro"],
+      "budget": "Orçamento estimado",
+      "budgets": ["Até R$ 20k", "R$ 20k – R$ 50k", "R$ 50k – R$ 100k", "Acima de R$ 100k", "Ainda não sei"],
+      "message": "Fale mais sobre o projeto",
+      "messagePlaceholder": "Descreva o que você precisa...",
+      "submit": "Enviar mensagem ↗",
+      "submitDone": "Mensagem enviada ✓",
+      "privacy": "Ao enviar, você concorda com nossa Política de Privacidade. Seus dados são usados apenas para responder sua mensagem.",
+      "select": "Selecionar..."
+    }
+  },
+  "footer": {
+    "tagline": "Construímos o digital que move negócios. Brasil · Remoto Global.",
+    "location": "Brasil · Remoto Global",
+    "copyright": "© 2025 Vortex Digital. Todos os direitos reservados.",
+    "cols": {
+      "services": {
+        "title": "Serviços",
+        "links": ["Desenvolvimento Web", "Apps Mobile", "Design UI/UX", "MVP para Startups", "E-commerce", "Consultoria"]
+      },
+      "company": {
+        "title": "Empresa",
+        "links": ["Sobre nós", "Portfólio", "Blog", "Processo", "Contato"]
+      },
+      "legal": {
+        "title": "Legal",
+        "links": ["Política de privacidade", "Termos de uso", "Política de cookies (LGPD)"]
+      }
+    }
+  },
+  "preloader": {
+    "letters": ["V", "o", "r", "t", "e", "x", "."]
+  }
+}
