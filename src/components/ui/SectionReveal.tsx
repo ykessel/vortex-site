@@ -1,13 +1,13 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import React, { useEffect, useRef } from 'react'
 import clsx from 'clsx'
 
 interface Props {
   children: React.ReactNode
   className?: string
   delay?: number
-  as?: keyof JSX.IntrinsicElements
+  as?: keyof React.JSX.IntrinsicElements
 }
 
 export function SectionReveal({ children, className, delay = 0, as: Tag = 'div' }: Props) {
